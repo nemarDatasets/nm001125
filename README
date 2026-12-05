@@ -24,6 +24,8 @@ Participant count: the upstream record text states no participant count; the 40 
 
 - The file names carry no task name; the task label `removingcardiacfield` was taken from the upstream record title (OSF project 8b6mt) in condensed form; no file or folder name carries a task name.
 
+- Anonymisation edit in BrainVision marker files: the acquisition date/time field of the `New Segment` marker is set to `19000101000000000000` in 40 of the 40 .vmrk files (the NEMAR identifier sanitiser replaces the recording date); marker positions, types and descriptions are unchanged.
+
 ## What was left out
 Everything that is not a raw recording: stimulus files, analysis code, derived or preprocessed data, documents, spreadsheets and archives. See the upstream record above for those files. No per-subject demographics were added: `participants.tsv` lists the subject labels only.
 
