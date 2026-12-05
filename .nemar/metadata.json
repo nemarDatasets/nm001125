@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Removing the cardiac field artefact from the EEG using neural network regression",
-  "description": "Raw EEG recordings from 40 participants performing a Simon task, collected to develop and evaluate a neural network regression approach for removing the cardiac field artifact from the EEG. The recordings include simultaneous ECG, an EEG-cap electrode attached to the chest, and response force channels. The data were recorded with a Brain Products system at 1000 Hz and converted to BIDS without altering signal values.",
-  "methods_description": "EEG was recorded with a Brain Products BrainVision system at 1000 Hz, with 59 EEG channels, two ECG channels (including an EEG-cap electrode on the chest), and two response force sensors during a Simon task.",
+  "description": "Raw EEG recordings from 40 participants performing a Simon task, collected to develop and evaluate removal of the cardiac field artifact from the EEG using neural network regression. The dataset includes simultaneous ECG, EEG-cap chest electrode, and response force channels recorded with a Brain Products system at 1000 Hz. It is a signal-identical BIDS conversion of the original OSF release.",
+  "methods_description": "EEG was recorded with a Brain Products amplifier at 1000 Hz (59 EEG channels) together with ECG, a chest-attached EEG-cap electrode, and left/right response force sensors, while participants performed a Simon task. Data are stored in BrainVision format with event markers listed in events.tsv.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -26,21 +26,21 @@
       "term": "EEG"
     },
     {
+      "term": "Electrocardiography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004562"
+    },
+    {
       "term": "cardiac field artifact"
+    },
+    {
+      "term": "artifact removal"
     },
     {
       "term": "neural network regression"
     },
     {
       "term": "Simon task"
-    },
-    {
-      "term": "artifact removal"
-    },
-    {
-      "term": "Electrocardiography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004562"
     }
   ],
   "related_identifiers": [
@@ -81,5 +81,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "91f42828ecd39e5f4577209eafc95164c4aa03bbc948cc9e0d82d861d4c42d3c"
+  "source_hash": "b8a386e1425089c4720c6d84552f390779b0c2b2e027028ddb527d48198f8ae6"
 }
