@@ -1,0 +1,85 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Stefan Arnau": {
+      "orcid": "0000-0002-8858-4287",
+      "affiliations": [
+        {
+          "name": "Leibniz Research Centre for Working Environment and Human Factors Dortmund (IfADo)  Dortmund Germany"
+        }
+      ]
+    },
+    "Fariba Sharifian": {},
+    "Edmund Wascher": {
+      "orcid": "0000-0003-3616-9767"
+    },
+    "Mauro Larra": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.17605/osf.io/8b6mt",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1111/psyp.14323",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001125",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001125",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Removing the cardiac field artefact from the EEG using neural network regression",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "28.67 GB (121 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".tsv",
+    ".vhdr",
+    ".vmrk",
+    ".yml"
+  ],
+  "description": "Raw EEG recordings from 40 participants, shared to support the removal of the cardiac field artifact from the EEG using neural network regression. The dataset is a BIDS conversion of the original OSF release, with BrainVision recordings sampled at 1000 Hz and event markers listed in events.tsv. It accompanies a methods paper on cardiac artifact correction in EEG.",
+  "methods_description": "EEG was recorded with Brain Products amplifiers at a sampling rate of 1000 Hz and stored in BrainVision format. The study was approved by the ethics committee of the Leibniz Research Centre for Working Environment and Human Factors, Dortmund.",
+  "keywords": [
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    },
+    {
+      "term": "cardiac field artifact"
+    },
+    {
+      "term": "artifact removal"
+    },
+    {
+      "term": "neural network regression"
+    },
+    {
+      "term": "Electrocardiography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004562"
+    }
+  ],
+  "source_hash": "c47545513fba633567d82c22047339383c8bb5b06c2a1efb541c17ee88fada15"
+}
