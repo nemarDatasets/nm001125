@@ -1,0 +1,501 @@
+{
+  "dataset_id": "nm001125",
+  "sources": [
+    {
+      "url": "https://osf.io/8b6mt/",
+      "note": "trigger_documentation.xlsx downloaded from OSF project 8b6mt (https://osf.io/download/jvkzh/) 2026-12-05"
+    }
+  ],
+  "trial_type": {
+    "DC Correction/": {
+      "name": "DC Correction/",
+      "description": "not documented upstream",
+      "source": "OSF 8b6mt trigger_documentation.xlsx (\"SimonHR Triggers\", sheet Tabelle1) lists no entry for this marker"
+    },
+    "Response/R  1": {
+      "name": "Response/R  1",
+      "description": "not documented upstream",
+      "source": "OSF 8b6mt trigger_documentation.xlsx (\"SimonHR Triggers\", sheet Tabelle1) lists no entry for this marker"
+    },
+    "Stimulus/S  1": {
+      "name": "stimulus trigger 1",
+      "description": "Stimulus onset trigger 1: stimID X, stimLoc L, startBlock SYS, keyMapping X left, blockHR SYS, blockChrono 1 (column names and values as in the trigger table).",
+      "source": "OSF 8b6mt trigger_documentation.xlsx (\"SimonHR Triggers\", sheet Tabelle1), row 15: trigger 1"
+    },
+    "Stimulus/S  3": {
+      "name": "stimulus trigger 3",
+      "description": "Stimulus onset trigger 3: stimID X, stimLoc L, startBlock SYS, keyMapping X left, blockHR SYS, blockChrono 3 (column names and values as in the trigger table).",
+      "source": "OSF 8b6mt trigger_documentation.xlsx (\"SimonHR Triggers\", sheet Tabelle1), row 17: trigger 3"
+    },
+    "Stimulus/S  5": {
+      "name": "stimulus trigger 5",
+      "description": "Stimulus onset trigger 5: stimID X, stimLoc L, startBlock SYS, keyMapping X left, blockHR SYS, blockChrono 5 (column names and values as in the trigger table).",
+      "source": "OSF 8b6mt trigger_documentation.xlsx (\"SimonHR Triggers\", sheet Tabelle1), row 19: trigger 5"
+    },
+    "Stimulus/S  7": {
+      "name": "stimulus trigger 7",
+      "description": "Stimulus onset trigger 7: stimID X, stimLoc L, startBlock SYS, keyMapping X left, blockHR DIA, blockChrono 2 (column names and values as in the trigger table).",
+      "source": "OSF 8b6mt trigger_documentation.xlsx (\"SimonHR Triggers\", sheet Tabelle1), row 21: trigger 7"
+    },
+    "Stimulus/S  9": {
+      "name": "stimulus trigger 9",
+      "description": "Stimulus onset trigger 9: stimID X, stimLoc L, startBlock SYS, keyMapping X left, blockHR DIA, blockChrono 4 (column names and values as in the trigger table).",
+      "source": "OSF 8b6mt trigger_documentation.xlsx (\"SimonHR Triggers\", sheet Tabelle1), row 23: trigger 9"
+    },
+    "Stimulus/S 11": {
+      "name": "stimulus trigger 11",
+      "description": "Stimulus onset trigger 11: stimID X, stimLoc L, startBlock SYS, keyMapping S left, blockHR SYS, blockChrono 1 (column names and values as in the trigger table).",
+      "source": "OSF 8b6mt trigger_documentation.xlsx (\"SimonHR Triggers\", sheet Tabelle1), row 25: trigger 11"
+    },
+    "Stimulus/S 13": {
+      "name": "stimulus trigger 13",
+      "description": "Stimulus onset trigger 13: stimID X, stimLoc L, startBlock SYS, keyMapping S left, blockHR SYS, blockChrono 3 (column names and values as in the trigger table).",
+      "source": "OSF 8b6mt trigger_documentation.xlsx (\"SimonHR Triggers\", sheet Tabelle1), row 27: trigger 13"
+    },
+    "Stimulus/S 15": {
+      "name": "stimulus trigger 15",
+      "description": "Stimulus onset trigger 15: stimID X, stimLoc L, startBlock SYS, keyMapping S left, blockHR SYS, blockChrono 5 (column names and values as in the trigger table).",
+      "source": "OSF 8b6mt trigger_documentation.xlsx (\"SimonHR Triggers\", sheet Tabelle1), row 29: trigger 15"
+    },
+    "Stimulus/S 17": {
+      "name": "stimulus trigger 17",
+      "description": "Stimulus onset trigger 17: stimID X, stimLoc L, startBlock SYS, keyMapping S left, blockHR DIA, blockChrono 2 (column names and values as in the trigger table).",
+      "source": "OSF 8b6mt trigger_documentation.xlsx (\"SimonHR Triggers\", sheet Tabelle1), row 31: trigger 17"
+    },
+    "Stimulus/S 19": {
+      "name": "stimulus trigger 19",
+      "description": "Stimulus onset trigger 19: stimID X, stimLoc L, startBlock SYS, keyMapping S left, blockHR DIA, blockChrono 4 (column names and values as in the trigger table).",
+      "source": "OSF 8b6mt trigger_documentation.xlsx (\"SimonHR Triggers\", sheet Tabelle1), row 33: trigger 19"
+    },
+    "Stimulus/S 22": {
+      "name": "stimulus trigger 22",
+      "description": "Stimulus onset trigger 22: stimID X, stimLoc L, startBlock DIA, keyMapping X left, blockHR SYS, blockChrono 2 (column names and values as in the trigger table).",
+      "source": "OSF 8b6mt trigger_documentation.xlsx (\"SimonHR Triggers\", sheet Tabelle1), row 36: trigger 22"
+    },
+    "Stimulus/S 24": {
+      "name": "stimulus trigger 24",
+      "description": "Stimulus onset trigger 24: stimID X, stimLoc L, startBlock DIA, keyMapping X left, blockHR SYS, blockChrono 4 (column names and values as in the trigger table).",
+      "source": "OSF 8b6mt trigger_documentation.xlsx (\"SimonHR Triggers\", sheet Tabelle1), row 38: trigger 24"
+    },
+    "Stimulus/S 26": {
+      "name": "stimulus trigger 26",
+      "description": "Stimulus onset trigger 26: stimID X, stimLoc L, startBlock DIA, keyMapping X left, blockHR DIA, blockChrono 1 (column names and values as in the trigger table).",
+      "source": "OSF 8b6mt trigger_documentation.xlsx (\"SimonHR Triggers\", sheet Tabelle1), row 40: trigger 26"
+    },
+    "Stimulus/S 28": {
+      "name": "stimulus trigger 28",
+      "description": "Stimulus onset trigger 28: stimID X, stimLoc L, startBlock DIA, keyMapping X left, blockHR DIA, blockChrono 3 (column names and values as in the trigger table).",
+      "source": "OSF 8b6mt trigger_documentation.xlsx (\"SimonHR Triggers\", sheet Tabelle1), row 42: trigger 28"
+    },
+    "Stimulus/S 30": {
+      "name": "stimulus trigger 30",
+      "description": "Stimulus onset trigger 30: stimID X, stimLoc L, startBlock DIA, keyMapping X left, blockHR DIA, blockChrono 5 (column names and values as in the trigger table).",
+      "source": "OSF 8b6mt trigger_documentation.xlsx (\"SimonHR Triggers\", sheet Tabelle1), row 44: trigger 30"
+    },
+    "Stimulus/S 32": {
+      "name": "stimulus trigger 32",
+      "description": "Stimulus onset trigger 32: stimID X, stimLoc L, startBlock DIA, keyMapping S left, blockHR SYS, blockChrono 2 (column names and values as in the trigger table).",
+      "source": "OSF 8b6mt trigger_documentation.xlsx (\"SimonHR Triggers\", sheet Tabelle1), row 46: trigger 32"
+    },
+    "Stimulus/S 34": {
+      "name": "stimulus trigger 34",
+      "description": "Stimulus onset trigger 34: stimID X, stimLoc L, startBlock DIA, keyMapping S left, blockHR SYS, blockChrono 4 (column names and values as in the trigger table).",
+      "source": "OSF 8b6mt trigger_documentation.xlsx (\"SimonHR Triggers\", sheet Tabelle1), row 48: trigger 34"
+    },
+    "Stimulus/S 36": {
+      "name": "stimulus trigger 36",
+      "description": "Stimulus onset trigger 36: stimID X, stimLoc L, startBlock DIA, keyMapping S left, blockHR DIA, blockChrono 1 (column names and values as in the trigger table).",
+      "source": "OSF 8b6mt trigger_documentation.xlsx (\"SimonHR Triggers\", sheet Tabelle1), row 50: trigger 36"
+    },
+    "Stimulus/S 38": {
+      "name": "stimulus trigger 38",
+      "description": "Stimulus onset trigger 38: stimID X, stimLoc L, startBlock DIA, keyMapping S left, blockHR DIA, blockChrono 3 (column names and values as in the trigger table).",
+      "source": "OSF 8b6mt trigger_documentation.xlsx (\"SimonHR Triggers\", sheet Tabelle1), row 52: trigger 38"
+    },
+    "Stimulus/S 40": {
+      "name": "stimulus trigger 40",
+      "description": "Stimulus onset trigger 40: stimID X, stimLoc L, startBlock DIA, keyMapping S left, blockHR DIA, blockChrono 5 (column names and values as in the trigger table).",
+      "source": "OSF 8b6mt trigger_documentation.xlsx (\"SimonHR Triggers\", sheet Tabelle1), row 54: trigger 40"
+    },
+    "Stimulus/S 41": {
+      "name": "stimulus trigger 41",
+      "description": "Stimulus onset trigger 41: stimID X, stimLoc R, startBlock SYS, keyMapping X left, blockHR SYS, blockChrono 1 (column names and values as in the trigger table).",
+      "source": "OSF 8b6mt trigger_documentation.xlsx (\"SimonHR Triggers\", sheet Tabelle1), row 55: trigger 41"
+    },
+    "Stimulus/S 43": {
+      "name": "stimulus trigger 43",
+      "description": "Stimulus onset trigger 43: stimID X, stimLoc R, startBlock SYS, keyMapping X left, blockHR SYS, blockChrono 3 (column names and values as in the trigger table).",
+      "source": "OSF 8b6mt trigger_documentation.xlsx (\"SimonHR Triggers\", sheet Tabelle1), row 57: trigger 43"
+    },
+    "Stimulus/S 45": {
+      "name": "stimulus trigger 45",
+      "description": "Stimulus onset trigger 45: stimID X, stimLoc R, startBlock SYS, keyMapping X left, blockHR SYS, blockChrono 5 (column names and values as in the trigger table).",
+      "source": "OSF 8b6mt trigger_documentation.xlsx (\"SimonHR Triggers\", sheet Tabelle1), row 59: trigger 45"
+    },
+    "Stimulus/S 47": {
+      "name": "stimulus trigger 47",
+      "description": "Stimulus onset trigger 47: stimID X, stimLoc R, startBlock SYS, keyMapping X left, blockHR DIA, blockChrono 2 (column names and values as in the trigger table).",
+      "source": "OSF 8b6mt trigger_documentation.xlsx (\"SimonHR Triggers\", sheet Tabelle1), row 61: trigger 47"
+    },
+    "Stimulus/S 49": {
+      "name": "stimulus trigger 49",
+      "description": "Stimulus onset trigger 49: stimID X, stimLoc R, startBlock SYS, keyMapping X left, blockHR DIA, blockChrono 4 (column names and values as in the trigger table).",
+      "source": "OSF 8b6mt trigger_documentation.xlsx (\"SimonHR Triggers\", sheet Tabelle1), row 63: trigger 49"
+    },
+    "Stimulus/S 51": {
+      "name": "stimulus trigger 51",
+      "description": "Stimulus onset trigger 51: stimID X, stimLoc R, startBlock SYS, keyMapping S left, blockHR SYS, blockChrono 1 (column names and values as in the trigger table).",
+      "source": "OSF 8b6mt trigger_documentation.xlsx (\"SimonHR Triggers\", sheet Tabelle1), row 65: trigger 51"
+    },
+    "Stimulus/S 53": {
+      "name": "stimulus trigger 53",
+      "description": "Stimulus onset trigger 53: stimID X, stimLoc R, startBlock SYS, keyMapping S left, blockHR SYS, blockChrono 3 (column names and values as in the trigger table).",
+      "source": "OSF 8b6mt trigger_documentation.xlsx (\"SimonHR Triggers\", sheet Tabelle1), row 67: trigger 53"
+    },
+    "Stimulus/S 55": {
+      "name": "stimulus trigger 55",
+      "description": "Stimulus onset trigger 55: stimID X, stimLoc R, startBlock SYS, keyMapping S left, blockHR SYS, blockChrono 5 (column names and values as in the trigger table).",
+      "source": "OSF 8b6mt trigger_documentation.xlsx (\"SimonHR Triggers\", sheet Tabelle1), row 69: trigger 55"
+    },
+    "Stimulus/S 57": {
+      "name": "stimulus trigger 57",
+      "description": "Stimulus onset trigger 57: stimID X, stimLoc R, startBlock SYS, keyMapping S left, blockHR DIA, blockChrono 2 (column names and values as in the trigger table).",
+      "source": "OSF 8b6mt trigger_documentation.xlsx (\"SimonHR Triggers\", sheet Tabelle1), row 71: trigger 57"
+    },
+    "Stimulus/S 59": {
+      "name": "stimulus trigger 59",
+      "description": "Stimulus onset trigger 59: stimID X, stimLoc R, startBlock SYS, keyMapping S left, blockHR DIA, blockChrono 4 (column names and values as in the trigger table).",
+      "source": "OSF 8b6mt trigger_documentation.xlsx (\"SimonHR Triggers\", sheet Tabelle1), row 73: trigger 59"
+    },
+    "Stimulus/S 62": {
+      "name": "stimulus trigger 62",
+      "description": "Stimulus onset trigger 62: stimID X, stimLoc R, startBlock DIA, keyMapping X left, blockHR SYS, blockChrono 2 (column names and values as in the trigger table).",
+      "source": "OSF 8b6mt trigger_documentation.xlsx (\"SimonHR Triggers\", sheet Tabelle1), row 76: trigger 62"
+    },
+    "Stimulus/S 64": {
+      "name": "stimulus trigger 64",
+      "description": "Stimulus onset trigger 64: stimID X, stimLoc R, startBlock DIA, keyMapping X left, blockHR SYS, blockChrono 4 (column names and values as in the trigger table).",
+      "source": "OSF 8b6mt trigger_documentation.xlsx (\"SimonHR Triggers\", sheet Tabelle1), row 78: trigger 64"
+    },
+    "Stimulus/S 66": {
+      "name": "stimulus trigger 66",
+      "description": "Stimulus onset trigger 66: stimID X, stimLoc R, startBlock DIA, keyMapping X left, blockHR DIA, blockChrono 1 (column names and values as in the trigger table).",
+      "source": "OSF 8b6mt trigger_documentation.xlsx (\"SimonHR Triggers\", sheet Tabelle1), row 80: trigger 66"
+    },
+    "Stimulus/S 68": {
+      "name": "stimulus trigger 68",
+      "description": "Stimulus onset trigger 68: stimID X, stimLoc R, startBlock DIA, keyMapping X left, blockHR DIA, blockChrono 3 (column names and values as in the trigger table).",
+      "source": "OSF 8b6mt trigger_documentation.xlsx (\"SimonHR Triggers\", sheet Tabelle1), row 82: trigger 68"
+    },
+    "Stimulus/S 70": {
+      "name": "stimulus trigger 70",
+      "description": "Stimulus onset trigger 70: stimID X, stimLoc R, startBlock DIA, keyMapping X left, blockHR DIA, blockChrono 5 (column names and values as in the trigger table).",
+      "source": "OSF 8b6mt trigger_documentation.xlsx (\"SimonHR Triggers\", sheet Tabelle1), row 84: trigger 70"
+    },
+    "Stimulus/S 72": {
+      "name": "stimulus trigger 72",
+      "description": "Stimulus onset trigger 72: stimID X, stimLoc R, startBlock DIA, keyMapping S left, blockHR SYS, blockChrono 2 (column names and values as in the trigger table).",
+      "source": "OSF 8b6mt trigger_documentation.xlsx (\"SimonHR Triggers\", sheet Tabelle1), row 86: trigger 72"
+    },
+    "Stimulus/S 74": {
+      "name": "stimulus trigger 74",
+      "description": "Stimulus onset trigger 74: stimID X, stimLoc R, startBlock DIA, keyMapping S left, blockHR SYS, blockChrono 4 (column names and values as in the trigger table).",
+      "source": "OSF 8b6mt trigger_documentation.xlsx (\"SimonHR Triggers\", sheet Tabelle1), row 88: trigger 74"
+    },
+    "Stimulus/S 76": {
+      "name": "stimulus trigger 76",
+      "description": "Stimulus onset trigger 76: stimID X, stimLoc R, startBlock DIA, keyMapping S left, blockHR DIA, blockChrono 1 (column names and values as in the trigger table).",
+      "source": "OSF 8b6mt trigger_documentation.xlsx (\"SimonHR Triggers\", sheet Tabelle1), row 90: trigger 76"
+    },
+    "Stimulus/S 78": {
+      "name": "stimulus trigger 78",
+      "description": "Stimulus onset trigger 78: stimID X, stimLoc R, startBlock DIA, keyMapping S left, blockHR DIA, blockChrono 3 (column names and values as in the trigger table).",
+      "source": "OSF 8b6mt trigger_documentation.xlsx (\"SimonHR Triggers\", sheet Tabelle1), row 92: trigger 78"
+    },
+    "Stimulus/S 80": {
+      "name": "stimulus trigger 80",
+      "description": "Stimulus onset trigger 80: stimID X, stimLoc R, startBlock DIA, keyMapping S left, blockHR DIA, blockChrono 5 (column names and values as in the trigger table).",
+      "source": "OSF 8b6mt trigger_documentation.xlsx (\"SimonHR Triggers\", sheet Tabelle1), row 94: trigger 80"
+    },
+    "Stimulus/S 81": {
+      "name": "stimulus trigger 81",
+      "description": "Stimulus onset trigger 81: stimID S, stimLoc L, startBlock SYS, keyMapping X left, blockHR SYS, blockChrono 1 (column names and values as in the trigger table).",
+      "source": "OSF 8b6mt trigger_documentation.xlsx (\"SimonHR Triggers\", sheet Tabelle1), row 15: trigger 81"
+    },
+    "Stimulus/S 83": {
+      "name": "stimulus trigger 83",
+      "description": "Stimulus onset trigger 83: stimID S, stimLoc L, startBlock SYS, keyMapping X left, blockHR SYS, blockChrono 3 (column names and values as in the trigger table).",
+      "source": "OSF 8b6mt trigger_documentation.xlsx (\"SimonHR Triggers\", sheet Tabelle1), row 17: trigger 83"
+    },
+    "Stimulus/S 85": {
+      "name": "stimulus trigger 85",
+      "description": "Stimulus onset trigger 85: stimID S, stimLoc L, startBlock SYS, keyMapping X left, blockHR SYS, blockChrono 5 (column names and values as in the trigger table).",
+      "source": "OSF 8b6mt trigger_documentation.xlsx (\"SimonHR Triggers\", sheet Tabelle1), row 19: trigger 85"
+    },
+    "Stimulus/S 87": {
+      "name": "stimulus trigger 87",
+      "description": "Stimulus onset trigger 87: stimID S, stimLoc L, startBlock SYS, keyMapping X left, blockHR DIA, blockChrono 2 (column names and values as in the trigger table).",
+      "source": "OSF 8b6mt trigger_documentation.xlsx (\"SimonHR Triggers\", sheet Tabelle1), row 21: trigger 87"
+    },
+    "Stimulus/S 89": {
+      "name": "stimulus trigger 89",
+      "description": "Stimulus onset trigger 89: stimID S, stimLoc L, startBlock SYS, keyMapping X left, blockHR DIA, blockChrono 4 (column names and values as in the trigger table).",
+      "source": "OSF 8b6mt trigger_documentation.xlsx (\"SimonHR Triggers\", sheet Tabelle1), row 23: trigger 89"
+    },
+    "Stimulus/S 91": {
+      "name": "stimulus trigger 91",
+      "description": "Stimulus onset trigger 91: stimID S, stimLoc L, startBlock SYS, keyMapping S left, blockHR SYS, blockChrono 1 (column names and values as in the trigger table).",
+      "source": "OSF 8b6mt trigger_documentation.xlsx (\"SimonHR Triggers\", sheet Tabelle1), row 25: trigger 91"
+    },
+    "Stimulus/S 93": {
+      "name": "stimulus trigger 93",
+      "description": "Stimulus onset trigger 93: stimID S, stimLoc L, startBlock SYS, keyMapping S left, blockHR SYS, blockChrono 3 (column names and values as in the trigger table).",
+      "source": "OSF 8b6mt trigger_documentation.xlsx (\"SimonHR Triggers\", sheet Tabelle1), row 27: trigger 93"
+    },
+    "Stimulus/S 95": {
+      "name": "stimulus trigger 95",
+      "description": "Stimulus onset trigger 95: stimID S, stimLoc L, startBlock SYS, keyMapping S left, blockHR SYS, blockChrono 5 (column names and values as in the trigger table).",
+      "source": "OSF 8b6mt trigger_documentation.xlsx (\"SimonHR Triggers\", sheet Tabelle1), row 29: trigger 95"
+    },
+    "Stimulus/S 97": {
+      "name": "stimulus trigger 97",
+      "description": "Stimulus onset trigger 97: stimID S, stimLoc L, startBlock SYS, keyMapping S left, blockHR DIA, blockChrono 2 (column names and values as in the trigger table).",
+      "source": "OSF 8b6mt trigger_documentation.xlsx (\"SimonHR Triggers\", sheet Tabelle1), row 31: trigger 97"
+    },
+    "Stimulus/S 99": {
+      "name": "stimulus trigger 99",
+      "description": "Stimulus onset trigger 99: stimID S, stimLoc L, startBlock SYS, keyMapping S left, blockHR DIA, blockChrono 4 (column names and values as in the trigger table).",
+      "source": "OSF 8b6mt trigger_documentation.xlsx (\"SimonHR Triggers\", sheet Tabelle1), row 33: trigger 99"
+    },
+    "Stimulus/S102": {
+      "name": "stimulus trigger 102",
+      "description": "Stimulus onset trigger 102: stimID S, stimLoc L, startBlock DIA, keyMapping X left, blockHR SYS, blockChrono 2 (column names and values as in the trigger table).",
+      "source": "OSF 8b6mt trigger_documentation.xlsx (\"SimonHR Triggers\", sheet Tabelle1), row 36: trigger 102"
+    },
+    "Stimulus/S104": {
+      "name": "stimulus trigger 104",
+      "description": "Stimulus onset trigger 104: stimID S, stimLoc L, startBlock DIA, keyMapping X left, blockHR SYS, blockChrono 4 (column names and values as in the trigger table).",
+      "source": "OSF 8b6mt trigger_documentation.xlsx (\"SimonHR Triggers\", sheet Tabelle1), row 38: trigger 104"
+    },
+    "Stimulus/S106": {
+      "name": "stimulus trigger 106",
+      "description": "Stimulus onset trigger 106: stimID S, stimLoc L, startBlock DIA, keyMapping X left, blockHR DIA, blockChrono 1 (column names and values as in the trigger table).",
+      "source": "OSF 8b6mt trigger_documentation.xlsx (\"SimonHR Triggers\", sheet Tabelle1), row 40: trigger 106"
+    },
+    "Stimulus/S108": {
+      "name": "stimulus trigger 108",
+      "description": "Stimulus onset trigger 108: stimID S, stimLoc L, startBlock DIA, keyMapping X left, blockHR DIA, blockChrono 3 (column names and values as in the trigger table).",
+      "source": "OSF 8b6mt trigger_documentation.xlsx (\"SimonHR Triggers\", sheet Tabelle1), row 42: trigger 108"
+    },
+    "Stimulus/S110": {
+      "name": "stimulus trigger 110",
+      "description": "Stimulus onset trigger 110: stimID S, stimLoc L, startBlock DIA, keyMapping X left, blockHR DIA, blockChrono 5 (column names and values as in the trigger table).",
+      "source": "OSF 8b6mt trigger_documentation.xlsx (\"SimonHR Triggers\", sheet Tabelle1), row 44: trigger 110"
+    },
+    "Stimulus/S112": {
+      "name": "stimulus trigger 112",
+      "description": "Stimulus onset trigger 112: stimID S, stimLoc L, startBlock DIA, keyMapping S left, blockHR SYS, blockChrono 2 (column names and values as in the trigger table).",
+      "source": "OSF 8b6mt trigger_documentation.xlsx (\"SimonHR Triggers\", sheet Tabelle1), row 46: trigger 112"
+    },
+    "Stimulus/S114": {
+      "name": "stimulus trigger 114",
+      "description": "Stimulus onset trigger 114: stimID S, stimLoc L, startBlock DIA, keyMapping S left, blockHR SYS, blockChrono 4 (column names and values as in the trigger table).",
+      "source": "OSF 8b6mt trigger_documentation.xlsx (\"SimonHR Triggers\", sheet Tabelle1), row 48: trigger 114"
+    },
+    "Stimulus/S116": {
+      "name": "stimulus trigger 116",
+      "description": "Stimulus onset trigger 116: stimID S, stimLoc L, startBlock DIA, keyMapping S left, blockHR DIA, blockChrono 1 (column names and values as in the trigger table).",
+      "source": "OSF 8b6mt trigger_documentation.xlsx (\"SimonHR Triggers\", sheet Tabelle1), row 50: trigger 116"
+    },
+    "Stimulus/S118": {
+      "name": "stimulus trigger 118",
+      "description": "Stimulus onset trigger 118: stimID S, stimLoc L, startBlock DIA, keyMapping S left, blockHR DIA, blockChrono 3 (column names and values as in the trigger table).",
+      "source": "OSF 8b6mt trigger_documentation.xlsx (\"SimonHR Triggers\", sheet Tabelle1), row 52: trigger 118"
+    },
+    "Stimulus/S120": {
+      "name": "stimulus trigger 120",
+      "description": "Stimulus onset trigger 120: stimID S, stimLoc L, startBlock DIA, keyMapping S left, blockHR DIA, blockChrono 5 (column names and values as in the trigger table).",
+      "source": "OSF 8b6mt trigger_documentation.xlsx (\"SimonHR Triggers\", sheet Tabelle1), row 54: trigger 120"
+    },
+    "Stimulus/S121": {
+      "name": "stimulus trigger 121",
+      "description": "Stimulus onset trigger 121: stimID S, stimLoc R, startBlock SYS, keyMapping X left, blockHR SYS, blockChrono 1 (column names and values as in the trigger table).",
+      "source": "OSF 8b6mt trigger_documentation.xlsx (\"SimonHR Triggers\", sheet Tabelle1), row 55: trigger 121"
+    },
+    "Stimulus/S123": {
+      "name": "stimulus trigger 123",
+      "description": "Stimulus onset trigger 123: stimID S, stimLoc R, startBlock SYS, keyMapping X left, blockHR SYS, blockChrono 3 (column names and values as in the trigger table).",
+      "source": "OSF 8b6mt trigger_documentation.xlsx (\"SimonHR Triggers\", sheet Tabelle1), row 57: trigger 123"
+    },
+    "Stimulus/S125": {
+      "name": "stimulus trigger 125",
+      "description": "Stimulus onset trigger 125: stimID S, stimLoc R, startBlock SYS, keyMapping X left, blockHR SYS, blockChrono 5 (column names and values as in the trigger table).",
+      "source": "OSF 8b6mt trigger_documentation.xlsx (\"SimonHR Triggers\", sheet Tabelle1), row 59: trigger 125"
+    },
+    "Stimulus/S127": {
+      "name": "stimulus trigger 127",
+      "description": "Stimulus onset trigger 127: stimID S, stimLoc R, startBlock SYS, keyMapping X left, blockHR DIA, blockChrono 2 (column names and values as in the trigger table).",
+      "source": "OSF 8b6mt trigger_documentation.xlsx (\"SimonHR Triggers\", sheet Tabelle1), row 61: trigger 127"
+    },
+    "Stimulus/S129": {
+      "name": "stimulus trigger 129",
+      "description": "Stimulus onset trigger 129: stimID S, stimLoc R, startBlock SYS, keyMapping X left, blockHR DIA, blockChrono 4 (column names and values as in the trigger table).",
+      "source": "OSF 8b6mt trigger_documentation.xlsx (\"SimonHR Triggers\", sheet Tabelle1), row 63: trigger 129"
+    },
+    "Stimulus/S131": {
+      "name": "stimulus trigger 131",
+      "description": "Stimulus onset trigger 131: stimID S, stimLoc R, startBlock SYS, keyMapping S left, blockHR SYS, blockChrono 1 (column names and values as in the trigger table).",
+      "source": "OSF 8b6mt trigger_documentation.xlsx (\"SimonHR Triggers\", sheet Tabelle1), row 65: trigger 131"
+    },
+    "Stimulus/S133": {
+      "name": "stimulus trigger 133",
+      "description": "Stimulus onset trigger 133: stimID S, stimLoc R, startBlock SYS, keyMapping S left, blockHR SYS, blockChrono 3 (column names and values as in the trigger table).",
+      "source": "OSF 8b6mt trigger_documentation.xlsx (\"SimonHR Triggers\", sheet Tabelle1), row 67: trigger 133"
+    },
+    "Stimulus/S135": {
+      "name": "stimulus trigger 135",
+      "description": "Stimulus onset trigger 135: stimID S, stimLoc R, startBlock SYS, keyMapping S left, blockHR SYS, blockChrono 5 (column names and values as in the trigger table).",
+      "source": "OSF 8b6mt trigger_documentation.xlsx (\"SimonHR Triggers\", sheet Tabelle1), row 69: trigger 135"
+    },
+    "Stimulus/S137": {
+      "name": "stimulus trigger 137",
+      "description": "Stimulus onset trigger 137: stimID S, stimLoc R, startBlock SYS, keyMapping S left, blockHR DIA, blockChrono 2 (column names and values as in the trigger table).",
+      "source": "OSF 8b6mt trigger_documentation.xlsx (\"SimonHR Triggers\", sheet Tabelle1), row 71: trigger 137"
+    },
+    "Stimulus/S139": {
+      "name": "stimulus trigger 139",
+      "description": "Stimulus onset trigger 139: stimID S, stimLoc R, startBlock SYS, keyMapping S left, blockHR DIA, blockChrono 4 (column names and values as in the trigger table).",
+      "source": "OSF 8b6mt trigger_documentation.xlsx (\"SimonHR Triggers\", sheet Tabelle1), row 73: trigger 139"
+    },
+    "Stimulus/S142": {
+      "name": "stimulus trigger 142",
+      "description": "Stimulus onset trigger 142: stimID S, stimLoc R, startBlock DIA, keyMapping X left, blockHR SYS, blockChrono 2 (column names and values as in the trigger table).",
+      "source": "OSF 8b6mt trigger_documentation.xlsx (\"SimonHR Triggers\", sheet Tabelle1), row 76: trigger 142"
+    },
+    "Stimulus/S144": {
+      "name": "stimulus trigger 144",
+      "description": "Stimulus onset trigger 144: stimID S, stimLoc R, startBlock DIA, keyMapping X left, blockHR SYS, blockChrono 4 (column names and values as in the trigger table).",
+      "source": "OSF 8b6mt trigger_documentation.xlsx (\"SimonHR Triggers\", sheet Tabelle1), row 78: trigger 144"
+    },
+    "Stimulus/S146": {
+      "name": "stimulus trigger 146",
+      "description": "Stimulus onset trigger 146: stimID S, stimLoc R, startBlock DIA, keyMapping X left, blockHR DIA, blockChrono 1 (column names and values as in the trigger table).",
+      "source": "OSF 8b6mt trigger_documentation.xlsx (\"SimonHR Triggers\", sheet Tabelle1), row 80: trigger 146"
+    },
+    "Stimulus/S148": {
+      "name": "stimulus trigger 148",
+      "description": "Stimulus onset trigger 148: stimID S, stimLoc R, startBlock DIA, keyMapping X left, blockHR DIA, blockChrono 3 (column names and values as in the trigger table).",
+      "source": "OSF 8b6mt trigger_documentation.xlsx (\"SimonHR Triggers\", sheet Tabelle1), row 82: trigger 148"
+    },
+    "Stimulus/S150": {
+      "name": "stimulus trigger 150",
+      "description": "Stimulus onset trigger 150: stimID S, stimLoc R, startBlock DIA, keyMapping X left, blockHR DIA, blockChrono 5 (column names and values as in the trigger table).",
+      "source": "OSF 8b6mt trigger_documentation.xlsx (\"SimonHR Triggers\", sheet Tabelle1), row 84: trigger 150"
+    },
+    "Stimulus/S152": {
+      "name": "stimulus trigger 152",
+      "description": "Stimulus onset trigger 152: stimID S, stimLoc R, startBlock DIA, keyMapping S left, blockHR SYS, blockChrono 2 (column names and values as in the trigger table).",
+      "source": "OSF 8b6mt trigger_documentation.xlsx (\"SimonHR Triggers\", sheet Tabelle1), row 86: trigger 152"
+    },
+    "Stimulus/S154": {
+      "name": "stimulus trigger 154",
+      "description": "Stimulus onset trigger 154: stimID S, stimLoc R, startBlock DIA, keyMapping S left, blockHR SYS, blockChrono 4 (column names and values as in the trigger table).",
+      "source": "OSF 8b6mt trigger_documentation.xlsx (\"SimonHR Triggers\", sheet Tabelle1), row 88: trigger 154"
+    },
+    "Stimulus/S156": {
+      "name": "stimulus trigger 156",
+      "description": "Stimulus onset trigger 156: stimID S, stimLoc R, startBlock DIA, keyMapping S left, blockHR DIA, blockChrono 1 (column names and values as in the trigger table).",
+      "source": "OSF 8b6mt trigger_documentation.xlsx (\"SimonHR Triggers\", sheet Tabelle1), row 90: trigger 156"
+    },
+    "Stimulus/S158": {
+      "name": "stimulus trigger 158",
+      "description": "Stimulus onset trigger 158: stimID S, stimLoc R, startBlock DIA, keyMapping S left, blockHR DIA, blockChrono 3 (column names and values as in the trigger table).",
+      "source": "OSF 8b6mt trigger_documentation.xlsx (\"SimonHR Triggers\", sheet Tabelle1), row 92: trigger 158"
+    },
+    "Stimulus/S160": {
+      "name": "stimulus trigger 160",
+      "description": "Stimulus onset trigger 160: stimID S, stimLoc R, startBlock DIA, keyMapping S left, blockHR DIA, blockChrono 5 (column names and values as in the trigger table).",
+      "source": "OSF 8b6mt trigger_documentation.xlsx (\"SimonHR Triggers\", sheet Tabelle1), row 94: trigger 160"
+    },
+    "Stimulus/S200": {
+      "name": "experiment start",
+      "description": "General trigger 200: experiment start.",
+      "source": "OSF 8b6mt trigger_documentation.xlsx (\"SimonHR Triggers\", sheet Tabelle1), \"general triggers\": experiment start = 200"
+    },
+    "Stimulus/S211": {
+      "name": "block 1 start",
+      "description": "General trigger 211: block x (chronological) start (the sheet gives the pattern 21x).",
+      "source": "OSF 8b6mt trigger_documentation.xlsx (\"SimonHR Triggers\", sheet Tabelle1), \"general triggers\": block x (chronological) start = 21x"
+    },
+    "Stimulus/S212": {
+      "name": "block 2 start",
+      "description": "General trigger 212: block x (chronological) start (the sheet gives the pattern 21x).",
+      "source": "OSF 8b6mt trigger_documentation.xlsx (\"SimonHR Triggers\", sheet Tabelle1), \"general triggers\": block x (chronological) start = 21x"
+    },
+    "Stimulus/S213": {
+      "name": "block 3 start",
+      "description": "General trigger 213: block x (chronological) start (the sheet gives the pattern 21x).",
+      "source": "OSF 8b6mt trigger_documentation.xlsx (\"SimonHR Triggers\", sheet Tabelle1), \"general triggers\": block x (chronological) start = 21x"
+    },
+    "Stimulus/S214": {
+      "name": "block 4 start",
+      "description": "General trigger 214: block x (chronological) start (the sheet gives the pattern 21x).",
+      "source": "OSF 8b6mt trigger_documentation.xlsx (\"SimonHR Triggers\", sheet Tabelle1), \"general triggers\": block x (chronological) start = 21x"
+    },
+    "Stimulus/S215": {
+      "name": "block 5 start",
+      "description": "General trigger 215: block x (chronological) start (the sheet gives the pattern 21x).",
+      "source": "OSF 8b6mt trigger_documentation.xlsx (\"SimonHR Triggers\", sheet Tabelle1), \"general triggers\": block x (chronological) start = 21x"
+    },
+    "Stimulus/S221": {
+      "name": "block 1 end",
+      "description": "General trigger 221: block x (chronological) end (the sheet gives the pattern 22x).",
+      "source": "OSF 8b6mt trigger_documentation.xlsx (\"SimonHR Triggers\", sheet Tabelle1), \"general triggers\": block x (chronological) end = 22x"
+    },
+    "Stimulus/S222": {
+      "name": "block 2 end",
+      "description": "General trigger 222: block x (chronological) end (the sheet gives the pattern 22x).",
+      "source": "OSF 8b6mt trigger_documentation.xlsx (\"SimonHR Triggers\", sheet Tabelle1), \"general triggers\": block x (chronological) end = 22x"
+    },
+    "Stimulus/S223": {
+      "name": "block 3 end",
+      "description": "General trigger 223: block x (chronological) end (the sheet gives the pattern 22x).",
+      "source": "OSF 8b6mt trigger_documentation.xlsx (\"SimonHR Triggers\", sheet Tabelle1), \"general triggers\": block x (chronological) end = 22x"
+    },
+    "Stimulus/S224": {
+      "name": "block 4 end",
+      "description": "General trigger 224: block x (chronological) end (the sheet gives the pattern 22x).",
+      "source": "OSF 8b6mt trigger_documentation.xlsx (\"SimonHR Triggers\", sheet Tabelle1), \"general triggers\": block x (chronological) end = 22x"
+    },
+    "Stimulus/S225": {
+      "name": "block 5 end",
+      "description": "General trigger 225: block x (chronological) end (the sheet gives the pattern 22x).",
+      "source": "OSF 8b6mt trigger_documentation.xlsx (\"SimonHR Triggers\", sheet Tabelle1), \"general triggers\": block x (chronological) end = 22x"
+    },
+    "Stimulus/S230": {
+      "name": "experiment end",
+      "description": "General trigger 230: experiment end.",
+      "source": "OSF 8b6mt trigger_documentation.xlsx (\"SimonHR Triggers\", sheet Tabelle1), \"general triggers\": experiment end = 230"
+    }
+  },
+  "value": {
+    "2": {
+      "name": "Response/R  1",
+      "description": "",
+      "source": "this dataset's events.tsv files: value 2 is recorded together with trial_type 'Response/R  1' in all 312250 events carrying that value (pairing read from the data, no upstream sentence)",
+      "auto": "pairing"
+    },
+    "1": {
+      "name": "DC Correction/",
+      "description": "",
+      "source": "this dataset's events.tsv files: value 1 is recorded together with trial_type 'DC Correction/' in all 1238 events carrying that value (pairing read from the data, no upstream sentence)",
+      "auto": "pairing"
+    },
+    "34": {
+      "name": "Stimulus/S230",
+      "description": "",
+      "source": "this dataset's events.tsv files: value 34 is recorded together with trial_type 'Stimulus/S230' in all 28 events carrying that value (pairing read from the data, no upstream sentence)",
+      "auto": "pairing"
+    }
+  }
+}

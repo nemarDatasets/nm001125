@@ -1,19 +1,96 @@
 {
-    "onset": {
-        "Description": "Onset (in seconds) of the event from the beginning of the first datapoint. Negative onsets account for events before the first stored data point.",
-        "Units": "s"
-    },
-    "duration": {
-        "Description": "Duration of the event in seconds from onset. Must be zero, positive, or 'n/a' if unavailable. A zero value indicates an impulse event. ",
-        "Units": "s"
-    },
-    "sample": {
-        "Description": "The event onset time in number of sampling points.First sample is 0."
-    },
-    "value": {
-        "Description": "The event code (also known as trigger code or event ID) associated with the event."
-    },
-    "trial_type": {
-        "Description": "The type, category, or name of the event."
+  "onset": {
+    "Description": "Onset (in seconds) of the event from the beginning of the first datapoint. Negative onsets account for events before the first stored data point.",
+    "Units": "s",
+    "LongName": "Event onset"
+  },
+  "duration": {
+    "Description": "Duration of the event in seconds from onset. Must be zero, positive, or 'n/a' if unavailable. A zero value indicates an impulse event. ",
+    "Units": "s",
+    "LongName": "Event duration"
+  },
+  "sample": {
+    "Description": "The event onset time in number of sampling points.First sample is 0.",
+    "LongName": "Event sample"
+  },
+  "value": {
+    "Description": "The event code (also known as trigger code or event ID) associated with the event.",
+    "LongName": "Event marker value",
+    "Levels": {
+      "1": "DC Correction/",
+      "2": "Response/R  1",
+      "3": "not documented upstream",
+      "4": "not documented upstream",
+      "5": "not documented upstream",
+      "6": "not documented upstream",
+      "7": "not documented upstream",
+      "8": "not documented upstream",
+      "9": "not documented upstream",
+      "10": "not documented upstream",
+      "11": "not documented upstream",
+      "12": "not documented upstream",
+      "13": "not documented upstream",
+      "14": "not documented upstream",
+      "15": "not documented upstream",
+      "16": "not documented upstream",
+      "17": "not documented upstream",
+      "18": "not documented upstream",
+      "19": "not documented upstream",
+      "20": "not documented upstream",
+      "21": "not documented upstream",
+      "22": "not documented upstream",
+      "23": "not documented upstream",
+      "24": "not documented upstream",
+      "25": "not documented upstream",
+      "26": "not documented upstream",
+      "27": "not documented upstream",
+      "28": "not documented upstream",
+      "29": "not documented upstream",
+      "30": "not documented upstream",
+      "31": "not documented upstream",
+      "32": "not documented upstream",
+      "33": "not documented upstream",
+      "34": "Stimulus/S230"
     }
+  },
+  "trial_type": {
+    "Description": "The type, category, or name of the event.",
+    "LongName": "Event category",
+    "Levels": {
+      "Response/R  1": "not documented upstream",
+      "Stimulus/S 22": "stimulus trigger 22: Stimulus onset trigger 22: stimID X, stimLoc L, startBlock DIA, keyMapping X left, blockHR SYS, blockChrono 2 (column names and values as in the trigger table).",
+      "Stimulus/S 24": "stimulus trigger 24: Stimulus onset trigger 24: stimID X, stimLoc L, startBlock DIA, keyMapping X left, blockHR SYS, blockChrono 4 (column names and values as in the trigger table).",
+      "Stimulus/S 26": "stimulus trigger 26: Stimulus onset trigger 26: stimID X, stimLoc L, startBlock DIA, keyMapping X left, blockHR DIA, blockChrono 1 (column names and values as in the trigger table).",
+      "Stimulus/S 28": "stimulus trigger 28: Stimulus onset trigger 28: stimID X, stimLoc L, startBlock DIA, keyMapping X left, blockHR DIA, blockChrono 3 (column names and values as in the trigger table).",
+      "Stimulus/S 30": "stimulus trigger 30: Stimulus onset trigger 30: stimID X, stimLoc L, startBlock DIA, keyMapping X left, blockHR DIA, blockChrono 5 (column names and values as in the trigger table).",
+      "Stimulus/S 62": "stimulus trigger 62: Stimulus onset trigger 62: stimID X, stimLoc R, startBlock DIA, keyMapping X left, blockHR SYS, blockChrono 2 (column names and values as in the trigger table).",
+      "Stimulus/S 64": "stimulus trigger 64: Stimulus onset trigger 64: stimID X, stimLoc R, startBlock DIA, keyMapping X left, blockHR SYS, blockChrono 4 (column names and values as in the trigger table).",
+      "Stimulus/S 66": "stimulus trigger 66: Stimulus onset trigger 66: stimID X, stimLoc R, startBlock DIA, keyMapping X left, blockHR DIA, blockChrono 1 (column names and values as in the trigger table).",
+      "Stimulus/S 68": "stimulus trigger 68: Stimulus onset trigger 68: stimID X, stimLoc R, startBlock DIA, keyMapping X left, blockHR DIA, blockChrono 3 (column names and values as in the trigger table).",
+      "Stimulus/S 70": "stimulus trigger 70: Stimulus onset trigger 70: stimID X, stimLoc R, startBlock DIA, keyMapping X left, blockHR DIA, blockChrono 5 (column names and values as in the trigger table).",
+      "Stimulus/S102": "stimulus trigger 102: Stimulus onset trigger 102: stimID S, stimLoc L, startBlock DIA, keyMapping X left, blockHR SYS, blockChrono 2 (column names and values as in the trigger table).",
+      "Stimulus/S104": "stimulus trigger 104: Stimulus onset trigger 104: stimID S, stimLoc L, startBlock DIA, keyMapping X left, blockHR SYS, blockChrono 4 (column names and values as in the trigger table).",
+      "Stimulus/S106": "stimulus trigger 106: Stimulus onset trigger 106: stimID S, stimLoc L, startBlock DIA, keyMapping X left, blockHR DIA, blockChrono 1 (column names and values as in the trigger table).",
+      "Stimulus/S108": "stimulus trigger 108: Stimulus onset trigger 108: stimID S, stimLoc L, startBlock DIA, keyMapping X left, blockHR DIA, blockChrono 3 (column names and values as in the trigger table).",
+      "Stimulus/S110": "stimulus trigger 110: Stimulus onset trigger 110: stimID S, stimLoc L, startBlock DIA, keyMapping X left, blockHR DIA, blockChrono 5 (column names and values as in the trigger table).",
+      "Stimulus/S142": "stimulus trigger 142: Stimulus onset trigger 142: stimID S, stimLoc R, startBlock DIA, keyMapping X left, blockHR SYS, blockChrono 2 (column names and values as in the trigger table).",
+      "Stimulus/S144": "stimulus trigger 144: Stimulus onset trigger 144: stimID S, stimLoc R, startBlock DIA, keyMapping X left, blockHR SYS, blockChrono 4 (column names and values as in the trigger table).",
+      "Stimulus/S146": "stimulus trigger 146: Stimulus onset trigger 146: stimID S, stimLoc R, startBlock DIA, keyMapping X left, blockHR DIA, blockChrono 1 (column names and values as in the trigger table).",
+      "Stimulus/S148": "stimulus trigger 148: Stimulus onset trigger 148: stimID S, stimLoc R, startBlock DIA, keyMapping X left, blockHR DIA, blockChrono 3 (column names and values as in the trigger table).",
+      "Stimulus/S150": "stimulus trigger 150: Stimulus onset trigger 150: stimID S, stimLoc R, startBlock DIA, keyMapping X left, blockHR DIA, blockChrono 5 (column names and values as in the trigger table).",
+      "Stimulus/S200": "experiment start: General trigger 200: experiment start.",
+      "Stimulus/S211": "block 1 start: General trigger 211: block x (chronological) start (the sheet gives the pattern 21x).",
+      "Stimulus/S212": "block 2 start: General trigger 212: block x (chronological) start (the sheet gives the pattern 21x).",
+      "Stimulus/S213": "block 3 start: General trigger 213: block x (chronological) start (the sheet gives the pattern 21x).",
+      "Stimulus/S214": "block 4 start: General trigger 214: block x (chronological) start (the sheet gives the pattern 21x).",
+      "Stimulus/S215": "block 5 start: General trigger 215: block x (chronological) start (the sheet gives the pattern 21x).",
+      "Stimulus/S221": "block 1 end: General trigger 221: block x (chronological) end (the sheet gives the pattern 22x).",
+      "Stimulus/S222": "block 2 end: General trigger 222: block x (chronological) end (the sheet gives the pattern 22x).",
+      "Stimulus/S223": "block 3 end: General trigger 223: block x (chronological) end (the sheet gives the pattern 22x).",
+      "Stimulus/S224": "block 4 end: General trigger 224: block x (chronological) end (the sheet gives the pattern 22x).",
+      "Stimulus/S225": "block 5 end: General trigger 225: block x (chronological) end (the sheet gives the pattern 22x).",
+      "Stimulus/S230": "experiment end: General trigger 230: experiment end.",
+      "DC Correction/": "not documented upstream"
+    }
+  }
 }
