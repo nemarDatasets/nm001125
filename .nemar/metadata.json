@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Removing the cardiac field artefact from the EEG using neural network regression",
-  "description": "Raw EEG recordings from 40 participants, shared to support work on removing the cardiac field artifact from the EEG using neural network regression. The dataset contains BrainVision EEG files sampled at 1000 Hz, with event markers listed in events.tsv. It is a BIDS conversion of the original OSF release and accompanies a Psychophysiology publication.",
-  "methods_description": "EEG was recorded with a Brain Products system at a sampling rate of 1000 Hz. Data are stored as BrainVision files with triggers documented in events.tsv. The study was approved by the ethics committee of the Leibniz Research Centre for Working Environment and Human Factors, Dortmund.",
+  "description": "Raw EEG recordings from 40 participants performing a Simon task, collected to develop and evaluate a neural network regression approach for removing the cardiac field artifact from the EEG. The recordings include simultaneous ECG, an EEG-cap electrode attached to the chest, and response force channels. The data were recorded with a Brain Products system at 1000 Hz and converted to BIDS without altering signal values.",
+  "methods_description": "EEG was recorded with a Brain Products BrainVision system at 1000 Hz, with 59 EEG channels, two ECG channels (including an EEG-cap electrode on the chest), and two response force sensors during a Simon task.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -23,19 +23,19 @@
   },
   "keywords": [
     {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+      "term": "EEG"
     },
     {
       "term": "cardiac field artifact"
     },
     {
-      "term": "artifact removal"
+      "term": "neural network regression"
     },
     {
-      "term": "neural network regression"
+      "term": "Simon task"
+    },
+    {
+      "term": "artifact removal"
     },
     {
       "term": "Electrocardiography",
@@ -71,7 +71,7 @@
     "eeg"
   ],
   "sizes": [
-    "28.68 GB (201 files)"
+    "28.70 GB (281 files)"
   ],
   "formats": [
     ".eeg",
@@ -81,5 +81,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "16dbb5297a182f6b53d8f3eae62d1d0d6031612f62b54bae9b30d74018572533"
+  "source_hash": "91f42828ecd39e5f4577209eafc95164c4aa03bbc948cc9e0d82d861d4c42d3c"
 }
