@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Removing the cardiac field artefact from the EEG using neural network regression",
-  "description": "Raw EEG recordings from 40 participants collected to support a method for removing the cardiac field artifact from the EEG using neural network regression. The dataset contains BrainVision recordings sampled at 1000 Hz, along with trigger event listings. It is a BIDS conversion of the original OSF release and accompanies a Psychophysiology publication.",
-  "methods_description": "EEG was recorded with Brain Products amplifiers at a sampling rate of 1000 Hz and stored in BrainVision format. The study was approved by the ethics committee of the Leibniz Research Centre for Working Environment and Human Factors, Dortmund.",
+  "description": "Raw EEG recordings from 40 participants, shared to support work on removing the cardiac field artifact from the EEG using neural network regression. The dataset contains BrainVision EEG files sampled at 1000 Hz, with event markers listed in events.tsv. It is a BIDS conversion of the original OSF release and accompanies a Psychophysiology publication.",
+  "methods_description": "EEG was recorded with a Brain Products system at a sampling rate of 1000 Hz. Data are stored as BrainVision files with triggers documented in events.tsv. The study was approved by the ethics committee of the Leibniz Research Centre for Working Environment and Human Factors, Dortmund.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -23,7 +23,10 @@
   },
   "keywords": [
     {
-      "term": "EEG"
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     },
     {
       "term": "cardiac field artifact"
@@ -35,9 +38,9 @@
       "term": "neural network regression"
     },
     {
-      "term": "Electroencephalography",
+      "term": "Electrocardiography",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004562"
     }
   ],
   "related_identifiers": [
@@ -78,5 +81,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "631c3c0a4c1ce2c58b4c6fc1192d64a31d431e83bb29c113bbcaae5bc7d28e29"
+  "source_hash": "16dbb5297a182f6b53d8f3eae62d1d0d6031612f62b54bae9b30d74018572533"
 }
