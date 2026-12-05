@@ -2,7 +2,7 @@
 
 ## What this dataset is
 
-BIDS (raw) EEG dataset: Removing the cardiac field artefact from the EEG using neural network regression. This deposit contains 40 participant(s); 40 EEG recording(s); task(s): removingcardiacfield. Source record: https://osf.io/8b6mt/.
+BIDS (raw) EEG dataset: Removing the cardiac field artefact from the EEG using neural network regression. This deposit contains 40 participant(s); 40 EEG recording(s); task(s): simonhr. Source record: https://osf.io/8b6mt/.
 This project is about removing the cardiac field artifact from the EEG using neural network regression. This repository contains the raw EEG data files, a table with basic demographic data of the participants, and a table documenting the meaning og the triggers in the EEG data.
 
 This BIDS dataset contains 40 recordings (40 BrainVision) from 40 subject labels, 67.8 h of data in total (measured from the file headers).
@@ -16,18 +16,18 @@ Stefan Arnau, Fariba Sharifian, Edmund Wascher, Mauro Larra. "Removing the cardi
 Upstream record: Removing the cardiac field artefact from the EEG using neural network regression, https://doi.org/10.17605/osf.io/8b6mt (CC0-1.0), retrieved 2026-12-05.
 Associated publication: https://doi.org/10.1111/psyp.14323
 
-Participant count: the upstream record text states no participant count; the 40 subject labels come from the upstream file and folder names, and no mapping of labels to participants was added or inferred.
+Participant count: 40 participants, as given by the record's `dataset_list.xlsx` (IDs 2 to 41, which are `sub-02` to `sub-41`) and by the associated publication (N = 40).
 
 ## What was converted
-- Every EEG/physiological recording in EDF, BDF, BrainVision or WFDB format found in the upstream record, one BIDS recording per upstream file. Subject, session, task and run labels come from the upstream file and folder names.
+- Every EEG/physiological recording in EDF, BDF, BrainVision or WFDB format found in the upstream record, one BIDS recording per upstream file. Subject labels come from the upstream file names (`VP<NN>` becomes `sub-<NN>`); the task label is explained below.
 - BrainVision files (header, marker and data file) are copied unmodified apart from file renaming and the references between the three files; the markers are also listed in `events.tsv`.
 
-- The file names carry no task name; the task label `removingcardiacfield` was taken from the upstream record title (OSF project 8b6mt) in condensed form; no file or folder name carries a task name.
+- The file names carry no task name; the task label `simonhr` is taken from the upstream record: the record's `trigger_documentation.xlsx` is titled "SimonHR Triggers" and the OSF project is tagged "Simon task".
 
 - Anonymisation edit in BrainVision marker files: the acquisition date/time field of the `New Segment` marker is set to `19000101000000000000` in 40 of the 40 .vmrk files (the NEMAR identifier sanitiser replaces the recording date); marker positions, types and descriptions are unchanged.
 
 ## What was left out
-Everything that is not a raw recording: stimulus files, analysis code, derived or preprocessed data, documents, spreadsheets and archives. See the upstream record above for those files. No per-subject demographics were added: `participants.tsv` lists the subject labels only.
+The record's other files are not part of this deposit: `dataset_list.xlsx` (age and gender of the participants), `trigger_documentation.xlsx` (the key to the trigger codes) and the wiki images. See the upstream record above for those files. No per-subject demographics were added: `participants.tsv` lists the subject labels only.
 
 ## Conversion
 
@@ -36,8 +36,11 @@ Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars without altering 
 ## Licence and ethics status (2026-12-05)
 
 - Licence recorded for this deposit: CC0-1.0 (matching the open licence stated by the source record).
-- Ethics approvals recorded in dataset_description.json: The ethics committee of the Leibniz Research Centre for Working Environment and Human Factors, Dortmund approved the study. The study was per- formed in accordance with the Declaration of Helsinki.
+- Ethics approvals recorded in dataset_description.json: The ethics committee of the Leibniz Research Centre for Working Environment and Human Factors, Dortmund approved the study.
 
 ## At a glance
 
-- 40 participant(s); 40 EEG recording(s); task(s): removingcardiacfield; device (sidecar): Brain Products; sampling 1000.0 Hz (conversion is signal-identical; details in Conversion above).
+- 40 participant(s); 40 EEG recording(s); task(s): simonhr; device (sidecar): Brain Products; sampling 1000.0 Hz (conversion is signal-identical; details in Conversion above).
+
+## Channel types
+The channels `ecg` and `ecgEEG` (an EEG-cap electrode attached to the chest) are typed ECG and the channels `left_force` and `right_force` (response force sensors) are typed MISC, from the channel names and the associated publication; the other 59 channels are EEG. The `[Comment]` text of the BrainVision headers is unchanged.

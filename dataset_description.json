@@ -20,8 +20,8 @@
     "https://osf.io/8b6mt/"
   ],
   "EthicsApprovals": [
-    "The ethics committee of the Leibniz Research Centre for Working Environment and Human Factors, Dortmund approved the study. The study was per- formed in accordance with the Declaration of Helsinki."
+    "The ethics committee of the Leibniz Research Centre for Working Environment and Human Factors, Dortmund approved the study."
   ],
-  "Version": "1.0.3",
+  "Version": "1.0.4",
   "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
 }

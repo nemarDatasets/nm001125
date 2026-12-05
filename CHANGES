@@ -1,3 +1,10 @@
+1.0.4 2026-12-05
+  - task label simonhr (from the record's trigger documentation title and the OSF tag) replaces removingcardiacfield.
+  - channel types: ecg/ecgEEG typed ECG, left_force/right_force typed MISC; channel counts in the sidecars updated.
+  - EthicsApprovals restated as the exact sentence of the associated publication.
+  - README: participant count, labels, left-out files and channel types stated from the record.
+  - Version in dataset_description.json set to 1.0.4 (was 1.0.3).
+
 1.0.3 2026-12-05
   - README: disclosed the anonymised New Segment dates in the marker files.
   - Version in dataset_description.json set to 1.0.3 (was 1.0.2).
