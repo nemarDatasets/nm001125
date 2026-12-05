@@ -1,0 +1,37 @@
+# Removing the cardiac field artefact from the EEG using neural network regression
+
+## What this dataset is
+
+BIDS (raw) EEG dataset: Removing the cardiac field artefact from the EEG using neural network regression. This deposit contains 40 participant(s); 40 EEG recording(s); task(s): recording. Source record: https://osf.io/8b6mt/.
+This project is about removing the cardiac field artifact from the EEG using neural network regression. This repository contains the raw EEG data files, a table with basic demographic data of the participants, and a table documenting the meaning og the triggers in the EEG data.
+
+This BIDS dataset contains 40 recordings (40 BrainVision) from 40 subject labels, 67.8 h of data in total (measured from the file headers).
+
+
+## Citation and contact
+
+Stefan Arnau, Fariba Sharifian, Edmund Wascher, Mauro Larra. "Removing the cardiac field artefact from the EEG using neural network regression". https://osf.io/8b6mt/. This deposit is a signal-identical BIDS conversion of that release.
+
+## Source
+Upstream record: Removing the cardiac field artefact from the EEG using neural network regression, https://doi.org/10.17605/osf.io/8b6mt (CC0-1.0), retrieved 2026-12-05.
+Associated publication: https://doi.org/10.1111/psyp.14323
+
+## What was converted
+- Every EEG/physiological recording in EDF, BDF, BrainVision or WFDB format found in the upstream record, one BIDS recording per upstream file. Subject, session, task and run labels come from the upstream file and folder names.
+- BrainVision files (header, marker and data file) are copied unmodified apart from file renaming and the references between the three files; the markers are also listed in `events.tsv`.
+
+## What was left out
+Everything that is not a raw recording: stimulus files, analysis code, derived or preprocessed data, documents, spreadsheets and archives. See the upstream record above for those files. No per-subject demographics were added: `participants.tsv` lists the subject labels only.
+
+## Conversion
+
+Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars without altering the underlying signal values. Sidecar sampling frequency: 1000.0 Hz.
+
+## Licence and ethics status (2026-12-05)
+
+- Licence recorded for this deposit: CC0-1.0 (matching the open licence stated by the source record).
+- Ethics approvals recorded in dataset_description.json: The ethics committee of the Leibniz Research Centre for Working Environment and Human Factors, Dortmund approved the study. The study was per- formed in accordance with the Declaration of Helsinki.
+
+## At a glance
+
+- 40 participant(s); 40 EEG recording(s); task(s): recording; device (sidecar): Brain Products; sampling 1000.0 Hz (conversion is signal-identical; details in Conversion above).

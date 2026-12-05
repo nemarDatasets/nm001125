@@ -1,0 +1,27 @@
+{
+  "Name": "Removing the cardiac field artefact from the EEG using neural network regression",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC0-1.0",
+  "Authors": [
+    "Stefan Arnau",
+    "Fariba Sharifian",
+    "Edmund Wascher",
+    "Mauro Larra"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.17605/osf.io/8b6mt",
+      "URL": "https://osf.io/8b6mt/"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1111/psyp.14323",
+    "https://osf.io/8b6mt/"
+  ],
+  "EthicsApprovals": [
+    "The ethics committee of the Leibniz Research Centre for Working Environment and Human Factors, Dortmund approved the study. The study was per- formed in accordance with the Declaration of Helsinki."
+  ],
+  "Version": "1.0.1",
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}
