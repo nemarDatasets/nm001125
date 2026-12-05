@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Removing the cardiac field artefact from the EEG using neural network regression",
+  "description": "Raw EEG recordings from 40 participants collected to support a method for removing the cardiac field artifact from the EEG using neural network regression. The dataset contains BrainVision recordings sampled at 1000 Hz, along with trigger event listings. It is a BIDS conversion of the original OSF release and accompanies a Psychophysiology publication.",
+  "methods_description": "EEG was recorded with Brain Products amplifiers at a sampling rate of 1000 Hz and stored in BrainVision format. The study was approved by the ethics committee of the Leibniz Research Centre for Working Environment and Human Factors, Dortmund.",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
   "authors": {
     "Stefan Arnau": {
       "orcid": "0000-0002-8858-4287",
@@ -16,6 +21,25 @@
     },
     "Mauro Larra": {}
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "cardiac field artifact"
+    },
+    {
+      "term": "artifact removal"
+    },
+    {
+      "term": "neural network regression"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.17605/osf.io/8b6mt",
@@ -38,16 +62,13 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Removing the cardiac field artefact from the EEG using neural network regression",
-  "license": "CC0-1.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
-    "28.67 GB (121 files)"
+    "28.68 GB (201 files)"
   ],
   "formats": [
     ".eeg",
@@ -57,29 +78,5 @@
     ".vmrk",
     ".yml"
   ],
-  "description": "Raw EEG recordings from 40 participants, shared to support the removal of the cardiac field artifact from the EEG using neural network regression. The dataset is a BIDS conversion of the original OSF release, with BrainVision recordings sampled at 1000 Hz and event markers listed in events.tsv. It accompanies a methods paper on cardiac artifact correction in EEG.",
-  "methods_description": "EEG was recorded with Brain Products amplifiers at a sampling rate of 1000 Hz and stored in BrainVision format. The study was approved by the ethics committee of the Leibniz Research Centre for Working Environment and Human Factors, Dortmund.",
-  "keywords": [
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
-    },
-    {
-      "term": "cardiac field artifact"
-    },
-    {
-      "term": "artifact removal"
-    },
-    {
-      "term": "neural network regression"
-    },
-    {
-      "term": "Electrocardiography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004562"
-    }
-  ],
-  "source_hash": "c47545513fba633567d82c22047339383c8bb5b06c2a1efb541c17ee88fada15"
+  "source_hash": "631c3c0a4c1ce2c58b4c6fc1192d64a31d431e83bb29c113bbcaae5bc7d28e29"
 }
