@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Removing the cardiac field artefact from the EEG using neural network regression",
-  "description": "BIDS-formatted raw EEG and ECG recordings from 40 healthy adults performing a lateralized visual choice Simon task, with stimulus presentation time-locked to cardiac systole or diastole. The dataset supports the development and evaluation of neural network regression for removing the cardiac field artifact from the EEG. It comprises 40 continuous BrainVision recordings totaling about 67.8 hours at 1000 Hz.",
-  "methods_description": "EEG was recorded at 1000 Hz with a Brain Products BrainAmp DC amplifier and 59 active Ag/AgCl actiCAP electrodes (10-20 system, online reference P9, ground Fpz). Two ECG channels were recorded: a bipolar Lead II trigger monitor and a cap electrode placed below the chest. Two force-sensor channels captured index-finger responses. Participants performed a Simon task (S vs. X) with stimuli presented 230 ms (systole) or 530 ms (diastole) after the ECG R-peak, across one practice block and four 20-minute experimental blocks.",
+  "description": "BIDS-formatted raw EEG and ECG recordings from 40 healthy adults performing a lateralized visual choice Simon task, with stimulus onset time-locked to cardiac systole or diastole. The dataset was collected to develop and evaluate neural network regression for removing the cardiac field artifact from the EEG. It includes 59 EEG channels, two ECG channels, and two response force channels recorded at 1000 Hz.",
+  "methods_description": "Data were recorded at 1000 Hz with a Brain Products BrainAmp DC amplifier and active Ag/AgCl actiCAP electrodes (10-20 system), with online reference P9 and ground Fpz. A bipolar Lead II ECG and a chest-mounted dropdown electrode were recorded alongside 59 scalp EEG channels and finger response force sensors. Participants completed one practice block and four 20-minute experimental blocks, with stimuli presented 230 ms (systole) or 530 ms (diastole) after the ECG R-peak.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -38,14 +38,12 @@
       "term": "Simon task"
     },
     {
+      "term": "artifact removal"
+    },
+    {
       "term": "Electroencephalography",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
-    },
-    {
-      "term": "Artifacts",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D016477"
     }
   ],
   "related_identifiers": [
@@ -86,5 +84,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "012d316d73b64346dc510d549b998d86cb96705ee7f6867dff8d740489e19266"
+  "source_hash": "d7922008c60ea4030c988b72ad6c4cbe251e2c5612cf137cbf4894508c0bcd7a"
 }
