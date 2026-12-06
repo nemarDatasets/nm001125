@@ -1,3 +1,7 @@
+1.0.7 2026-12-06
+  - Updated 'value' column description across all 40 *_events.json sidecars to document MNE-BIDS per-recording event index numbering accurately without misleading Levels, preserving full SimonHR trigger Levels on trial_type.
+  - Version in dataset_description.json set to 1.0.7 (was 1.0.6).
+
 1.0.6 2026-12-06
   - Added CC0-1.0 LICENSE file matching OSF 8b6mt and populated BrainAmp DC / actiCAP acquisition parameters (PowerLineFrequency=50, EEGReference='P9', EEGGround='Fpz', HardwareFilters 250 Hz low-pass, TaskDescription) across all 40 *_eeg.json sidecars from Arnau et al. (2023, Sec. 2.3-2.4).
   - Updated README with complete acquisition, channel-type, task-label, header-anonymisation, and scope documentation.
