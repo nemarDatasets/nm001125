@@ -1,3 +1,8 @@
+1.0.6 2026-12-06
+  - Added CC0-1.0 LICENSE file matching OSF 8b6mt and populated BrainAmp DC / actiCAP acquisition parameters (PowerLineFrequency=50, EEGReference='P9', EEGGround='Fpz', HardwareFilters 250 Hz low-pass, TaskDescription) across all 40 *_eeg.json sidecars from Arnau et al. (2023, Sec. 2.3-2.4).
+  - Updated README with complete acquisition, channel-type, task-label, header-anonymisation, and scope documentation.
+  - Version in dataset_description.json set to 1.0.6 (was 1.0.5).
+
 1.0.5 2026-12-05
   - events.json: column descriptions and Levels for event codes, taken from the upstream record/paper listed in code/events_code_table.json (1310 of 2670 entries are "not documented upstream") (enrich_events).
 

@@ -1,18 +1,27 @@
 {
   "TaskName": "simonhr",
   "Manufacturer": "Brain Products",
-  "PowerLineFrequency": "n/a",
+  "PowerLineFrequency": 50,
   "SamplingFrequency": 1000.0,
   "SoftwareFilters": "n/a",
   "RecordingDuration": 5846.679,
   "RecordingType": "continuous",
-  "EEGReference": "n/a",
-  "EEGGround": "n/a",
-  "EEGPlacementScheme": "n/a",
+  "EEGReference": "P9",
+  "EEGGround": "Fpz",
+  "EEGPlacementScheme": "extended 10-20 system",
   "EEGChannelCount": 59,
   "EOGChannelCount": 0,
   "ECGChannelCount": 2,
   "EMGChannelCount": 0,
   "MiscChannelCount": 2,
-  "TriggerChannelCount": 0
+  "TriggerChannelCount": 0,
+  "TaskDescription": "Lateralized visual choice Simon task (S vs. X stimuli presented left or right of fixation) with stimulus onsets time-locked to cardiac systole (230 ms post-R-peak) or diastole (530 ms post-R-peak) across one practice block and four 20-min experimental blocks.",
+  "ManufacturersModelName": "BrainAmp DC",
+  "CapManufacturer": "Brain Products",
+  "CapManufacturersModelName": "actiCAP",
+  "HardwareFilters": {
+    "LowPassFilter": {
+      "CutoffHz": 250.0
+    }
+  }
 }

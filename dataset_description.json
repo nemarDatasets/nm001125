@@ -22,6 +22,6 @@
   "EthicsApprovals": [
     "The ethics committee of the Leibniz Research Centre for Working Environment and Human Factors, Dortmund approved the study."
   ],
-  "Version": "1.0.5",
-  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+  "Version": "1.0.6",
+  "HowToAcknowledge": "Please cite the OSF dataset (Arnau, Sharifian, Wascher, & Larra, 2022, \"Removing the cardiac field artefact from the EEG using neural network regression\", https://doi.org/10.17605/osf.io/8b6mt) and the associated article: Arnau, S., Sharifian, F., Wascher, E., & Larra, M. F. (2023). Removing the cardiac field artifact from the EEG using neural network regression. Psychophysiology, 60(9), e14323 (https://doi.org/10.1111/psyp.14323)."
 }

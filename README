@@ -1,50 +1,34 @@
 # Removing the cardiac field artefact from the EEG using neural network regression
 
-## What this dataset is
+## Overview
 
-BIDS (raw) EEG dataset: Removing the cardiac field artefact from the EEG using neural network regression. This deposit contains 40 participant(s); 40 EEG recording(s); task(s): simonhr. Source record: https://osf.io/8b6mt/.
-This project is about removing the cardiac field artifact from the EEG using neural network regression. This repository contains the raw EEG data files, a table with basic demographic data of the participants, and a table documenting the meaning og the triggers in the EEG data.
+BIDS-EEG (`BIDS 1.10.0`, `DatasetType: raw`) conversion of the raw BrainVision EEG and ECG recordings from **Removing the cardiac field artefact from the EEG using neural network regression** (`https://doi.org/10.17605/osf.io/8b6mt`, `https://osf.io/8b6mt/`, `CC0-1.0`), accompanying Arnau, Sharifian, Wascher, & Larra (2023, *Psychophysiology*, `60`(9), `e14323`, `https://doi.org/10.1111/psyp.14323`).
 
-This BIDS dataset contains 40 recordings (40 BrainVision) from 40 subject labels, 67.8 h of data in total (measured from the file headers).
+- **Participants (`40` healthy adults, `sub-02` to `sub-41`):** `N = 40` (`20` female), matching both the associated publication (`N = 40` in Section 2.2) and the `40` participant IDs (`2` to `41`) in the upstream `dataset_list.xlsx` table (`VP02`–`VP41` -> `sub-02`–`sub-41`).
+- **Recordings and duration:** `40` continuous BrainVision recordings (`1` per participant, `16-bit` binary `.eeg` with `.vhdr`/`.vmrk`), totaling **`67.8416` hours** (`1000.0 Hz` sampling rate).
 
+## Acquisition and channel layout
 
-## Citation and contact
+- **Amplifier and montage (`1000.0 Hz`, Dortmund, `50 Hz` mains):** Recorded with a **Brain Products BrainAmp DC** amplifier and active Ag/AgCl electrodes (**actiCAP**, `10-20` system) at `1000.0 Hz` with a `250.0 Hz` hardware low-pass filter (`0.0`–`250.0 Hz`), online reference at **`P9`**, and ground at **`Fpz`**.
+- **Channel types (`63` channels total per recording, `units = uV`):**
+  - **`59` `EEG` channels:** Scalp electrodes recorded against online reference `P9` (`0.1 uV` resolution).
+  - **`2` `ECG` channels (`ecg`, `ecgEEG`):** `ecg` is the bipolar Lead II cardiac trigger monitor input (`152.6 uV` AUX resolution) and `ecgEEG` is a dropdown cap electrode attached below the chest and referenced to `P9` to approximate the cardiac field artifact.
+  - **`2` `MISC` channels (`left_force`, `right_force`):** Left and right index-finger response force sensor AUX inputs (`152.6 uV` resolution).
 
-Stefan Arnau, Fariba Sharifian, Edmund Wascher, Mauro Larra. "Removing the cardiac field artefact from the EEG using neural network regression". https://osf.io/8b6mt/. This deposit is a signal-identical BIDS conversion of that release.
+## Task label provenance and BIDS packaging details
 
-## Source
-Upstream record: Removing the cardiac field artefact from the EEG using neural network regression, https://doi.org/10.17605/osf.io/8b6mt (CC0-1.0), retrieved 2026-12-05.
-Associated publication: https://doi.org/10.1111/psyp.14323
-
-Participant count: 40 participants, as given by the record's `dataset_list.xlsx` (IDs 2 to 41, which are `sub-02` to `sub-41`) and by the associated publication (N = 40).
-
-## What was converted
-- Every EEG/physiological recording in EDF, BDF, BrainVision or WFDB format found in the upstream record, one BIDS recording per upstream file. Subject labels come from the upstream file names (`VP<NN>` becomes `sub-<NN>`); the task label is explained below.
-- BrainVision files (header, marker and data file) are copied unmodified apart from file renaming and the references between the three files; the markers are also listed in `events.tsv`.
-
-- The file names carry no task name; the task label `simonhr` is taken from the upstream record: the record's `trigger_documentation.xlsx` is titled "SimonHR Triggers" and the OSF project is tagged "Simon task".
-
-- Anonymisation edit in BrainVision marker files: the acquisition date/time field of the `New Segment` marker is set to `19000101000000000000` in 40 of the 40 .vmrk files (the NEMAR identifier sanitiser replaces the recording date); marker positions, types and descriptions are unchanged.
-
-## What was left out
-The record's other files are not part of this deposit: `dataset_list.xlsx` (age and gender of the participants), `trigger_documentation.xlsx` (the key to the trigger codes) and the wiki images. See the upstream record above for those files. No per-subject demographics were added: `participants.tsv` lists the subject labels only.
-
-## Conversion
-
-Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars without altering the underlying signal values. Sidecar sampling frequency: 1000.0 Hz.
-
-## Licence and ethics status (2026-12-05)
-
-- Licence recorded for this deposit: CC0-1.0 (matching the open licence stated by the source record).
-- Ethics approvals recorded in dataset_description.json: The ethics committee of the Leibniz Research Centre for Working Environment and Human Factors, Dortmund approved the study.
-
-## At a glance
-
-- 40 participant(s); 40 EEG recording(s); task(s): simonhr; device (sidecar): Brain Products; sampling 1000.0 Hz (conversion is signal-identical; details in Conversion above).
-
-## Channel types
-The channels `ecg` and `ecgEEG` (an EEG-cap electrode attached to the chest) are typed ECG and the channels `left_force` and `right_force` (response force sensors) are typed MISC, from the channel names and the associated publication; the other 59 channels are EEG. The `[Comment]` text of the BrainVision headers is unchanged.
+- **Task label (`task-simonhr`):** Because the upstream file names (`VP02`–`VP41`) carry only participant IDs, the BIDS task label `simonhr` is derived directly from the upstream trigger documentation title (`trigger_documentation.xlsx`: *"SimonHR Triggers"*) and OSF project tag (*"Simon task"*). Participants performed a lateralized `S` vs. `X` visual choice Simon task with stimulus presentation time-locked either to cardiac systole (`230 ms` after the ECG R-peak) or diastole (`530 ms` after the R-peak) across one practice block and four `20-min` experimental blocks.
+- **Signal fidelity and header anonymisation:** All `40` `.eeg` binary data files have identical byte content (`SHA-256` verified) to the upstream `eeg_data/VP*.eeg` files on OSF. In `.vhdr`, only `DataFile` and `MarkerFile` filenames were updated to BIDS names while `[Comment]` lines (which contain clock times without calendar dates) remain as recorded. In all `40` `.vmrk` marker files, the calendar date/time field on `New Segment` was replaced with the anonymised placeholder `19000101000000000000`; marker sample positions, types, and descriptions are unchanged, and `*_scans.tsv` records `acq_time = n/a`.
+- **Repository scope and omitted upstream files:** All `120` BrainVision files (`40` `.eeg`/`.vhdr`/`.vmrk` triplets) in `eeg_data/` are included. Non-recording files at the OSF project root — `dataset_list.xlsx` (participant age and gender table), `trigger_documentation.xlsx` (trigger code spreadsheet, documented in `*_events.json` and `code/events_code_table.json`), and the `Wiki images` folder — are not copied as binary spreadsheets/images; `participants.tsv` lists `participant_id` only.
 
 ## Events
+
 The `*_events.tsv` files hold the event markers and scored annotations of the recordings. The `*_events.json` files document the columns and the event codes. Every code meaning is taken from the upstream record, paper or files listed in `code/events_code_table.json`, which quotes the sentence or file each meaning comes from; a code whose meaning the upstream material does not state is kept as recorded and described as "not documented upstream".
 <!-- enrich_events -->
+
+## Source, citation, licence, and ethics (`2026-12-06`)
+
+- **Upstream dataset (`SourceDatasets`):** Stefan Arnau, Fariba Sharifian, Edmund Wascher, & Mauro Larra (2022). *Removing the cardiac field artefact from the EEG using neural network regression*. OSF, `https://doi.org/10.17605/osf.io/8b6mt` (`https://osf.io/8b6mt/`).
+- **Associated publication:** Arnau, S., Sharifian, F., Wascher, E., & Larra, M. F. (2023). Removing the cardiac field artifact from the EEG using neural network regression. *Psychophysiology*, `60`(9), `e14323` (`https://doi.org/10.1111/psyp.14323`).
+- **Licence:** `CC0-1.0` (CC0 1.0 Universal, matching OSF node `8b6mt`; see `LICENSE`).
+- **Ethics approval (`EthicsApprovals`):** `"The ethics committee of the Leibniz Research Centre for Working Environment and Human Factors, Dortmund approved the study."` (verbatim from Arnau et al., 2023, Section 2.2).
