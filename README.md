@@ -1,0 +1,36 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001125-blue)](https://doi.org/10.82901/nemar.nm001125)
+
+# Removing the cardiac field artefact from the EEG using neural network regression
+
+## Overview
+
+BIDS-EEG (`BIDS 1.10.0`, `DatasetType: raw`) conversion of the raw BrainVision EEG and ECG recordings from **Removing the cardiac field artefact from the EEG using neural network regression** (`https://doi.org/10.17605/osf.io/8b6mt`, `https://osf.io/8b6mt/`, `CC0-1.0`), accompanying Arnau, Sharifian, Wascher, & Larra (2023, *Psychophysiology*, `60`(9), `e14323`, `https://doi.org/10.1111/psyp.14323`).
+
+- **Participants (`40` healthy adults, `sub-02` to `sub-41`):** `N = 40` (`20` female), matching both the associated publication (`N = 40` in Section 2.2) and the `40` participant IDs (`2` to `41`) in the upstream `dataset_list.xlsx` table (`VP02`–`VP41` -> `sub-02`–`sub-41`).
+- **Recordings and duration:** `40` continuous BrainVision recordings (`1` per participant, `16-bit` binary `.eeg` with `.vhdr`/`.vmrk`), totaling **`67.8416` hours** (`1000.0 Hz` sampling rate).
+
+## Acquisition and channel layout
+
+- **Amplifier and montage (`1000.0 Hz`, Dortmund, `50 Hz` mains):** Recorded with a **Brain Products BrainAmp DC** amplifier and active Ag/AgCl electrodes (**actiCAP**, `10-20` system) at `1000.0 Hz` with a `250.0 Hz` hardware low-pass filter (`0.0`–`250.0 Hz`), online reference at **`P9`**, and ground at **`Fpz`**.
+- **Channel types (`63` channels total per recording, `units = uV`):**
+  - **`59` `EEG` channels:** Scalp electrodes recorded against online reference `P9` (`0.1 uV` resolution).
+  - **`2` `ECG` channels (`ecg`, `ecgEEG`):** `ecg` is the bipolar Lead II cardiac trigger monitor input (`152.6 uV` AUX resolution) and `ecgEEG` is a dropdown cap electrode attached below the chest and referenced to `P9` to approximate the cardiac field artifact.
+  - **`2` `MISC` channels (`left_force`, `right_force`):** Left and right index-finger response force sensor AUX inputs (`152.6 uV` resolution).
+
+## Task label provenance and BIDS packaging details
+
+- **Task label (`task-simonhr`):** Because the upstream file names (`VP02`–`VP41`) carry only participant IDs, the BIDS task label `simonhr` is derived directly from the upstream trigger documentation title (`trigger_documentation.xlsx`: *"SimonHR Triggers"*) and OSF project tag (*"Simon task"*). Participants performed a lateralized `S` vs. `X` visual choice Simon task with stimulus presentation time-locked either to cardiac systole (`230 ms` after the ECG R-peak) or diastole (`530 ms` after the R-peak) across one practice block and four `20-min` experimental blocks.
+- **Signal fidelity and header anonymisation:** All `40` `.eeg` binary data files have identical byte content (`SHA-256` verified) to the upstream `eeg_data/VP*.eeg` files on OSF. In `.vhdr`, only `DataFile` and `MarkerFile` filenames were updated to BIDS names while `[Comment]` lines (which contain clock times without calendar dates) remain as recorded. In all `40` `.vmrk` marker files, the calendar date/time field on `New Segment` was replaced with the anonymised placeholder `19000101000000000000`; marker sample positions, types, and descriptions are unchanged, and `*_scans.tsv` records `acq_time = n/a`.
+- **Repository scope and omitted upstream files:** All `120` BrainVision files (`40` `.eeg`/`.vhdr`/`.vmrk` triplets) in `eeg_data/` are included. Non-recording files at the OSF project root — `dataset_list.xlsx` (participant age and gender table), `trigger_documentation.xlsx` (trigger code spreadsheet, documented in `*_events.json` and `code/events_code_table.json`), and the `Wiki images` folder — are not copied as binary spreadsheets/images; `participants.tsv` lists `participant_id` only.
+
+## Events
+
+The `*_events.tsv` files hold the event markers and scored annotations of the recordings. The `*_events.json` files document the columns and the event codes. Every code meaning is taken from the upstream record, paper or files listed in `code/events_code_table.json`, which quotes the sentence or file each meaning comes from; a code whose meaning the upstream material does not state is kept as recorded and described as "not documented upstream".
+<!-- enrich_events -->
+
+## Source, citation, licence, and ethics (`2026-12-06`)
+
+- **Upstream dataset (`SourceDatasets`):** Stefan Arnau, Fariba Sharifian, Edmund Wascher, & Mauro Larra (2022). *Removing the cardiac field artefact from the EEG using neural network regression*. OSF, `https://doi.org/10.17605/osf.io/8b6mt` (`https://osf.io/8b6mt/`).
+- **Associated publication:** Arnau, S., Sharifian, F., Wascher, E., & Larra, M. F. (2023). Removing the cardiac field artifact from the EEG using neural network regression. *Psychophysiology*, `60`(9), `e14323` (`https://doi.org/10.1111/psyp.14323`).
+- **Licence:** `CC0-1.0` (CC0 1.0 Universal, matching OSF node `8b6mt`; see `LICENSE`).
+- **Ethics approval (`EthicsApprovals`):** `"The ethics committee of the Leibniz Research Centre for Working Environment and Human Factors, Dortmund approved the study."` (verbatim from Arnau et al., 2023, Section 2.2).
