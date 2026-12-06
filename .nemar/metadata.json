@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Removing the cardiac field artefact from the EEG using neural network regression",
-  "description": "Raw EEG recordings from 40 participants performing a Simon task, collected to develop and evaluate removal of the cardiac field artifact from the EEG using neural network regression. The dataset includes simultaneous ECG, EEG-cap chest electrode, and response force channels recorded with a Brain Products system at 1000 Hz. It is a signal-identical BIDS conversion of the original OSF release.",
-  "methods_description": "EEG was recorded with a Brain Products amplifier at 1000 Hz (59 EEG channels) together with ECG, a chest-attached EEG-cap electrode, and left/right response force sensors, while participants performed a Simon task. Data are stored in BrainVision format with event markers listed in events.tsv.",
+  "description": "BIDS-formatted raw EEG and ECG recordings from 40 healthy adults performing a lateralized visual choice Simon task, with stimulus presentation time-locked to cardiac systole or diastole. The dataset supports the development and evaluation of neural network regression for removing the cardiac field artifact from the EEG. It comprises 40 continuous BrainVision recordings totaling about 67.8 hours at 1000 Hz.",
+  "methods_description": "EEG was recorded at 1000 Hz with a Brain Products BrainAmp DC amplifier and 59 active Ag/AgCl actiCAP electrodes (10-20 system, online reference P9, ground Fpz). Two ECG channels were recorded: a bipolar Lead II trigger monitor and a cap electrode placed below the chest. Two force-sensor channels captured index-finger responses. Participants performed a Simon task (S vs. X) with stimuli presented 230 ms (systole) or 530 ms (diastole) after the ECG R-peak, across one practice block and four 20-minute experimental blocks.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -26,21 +26,26 @@
       "term": "EEG"
     },
     {
-      "term": "Electrocardiography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004562"
+      "term": "ECG"
     },
     {
       "term": "cardiac field artifact"
-    },
-    {
-      "term": "artifact removal"
     },
     {
       "term": "neural network regression"
     },
     {
       "term": "Simon task"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    },
+    {
+      "term": "Artifacts",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D016477"
     }
   ],
   "related_identifiers": [
@@ -81,5 +86,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "b8a386e1425089c4720c6d84552f390779b0c2b2e027028ddb527d48198f8ae6"
+  "source_hash": "012d316d73b64346dc510d549b998d86cb96705ee7f6867dff8d740489e19266"
 }
